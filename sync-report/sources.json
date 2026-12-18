@@ -1,0 +1,12 @@
+[
+  {
+    "name": "jqk4388-private",
+    "url": "https://api.github.com/repos/jqk4388/guoapp-modules-private/contents/index.json?ref=main",
+    "sha256": "5cc509d4d5f6d8bd04937ac0388bd73f41253407418b779633cb76db07e274ca"
+  },
+  {
+    "name": "zhao-zg",
+    "url": "https://api.github.com/repos/zhao-zg/index/contents/index.json?ref=main",
+    "sha256": "1ed73364343072867d3267cbacc3dcb560e06b583e73eaa56fff13e0f0ae5405"
+  }
+]

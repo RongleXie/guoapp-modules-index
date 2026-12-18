@@ -1,0 +1,24 @@
+[
+  {
+    "id": "huangdou",
+    "selected": "jqk4388-private",
+    "sources": [
+      "jqk4388-private",
+      "zhao-zg"
+    ],
+    "versions": {
+      "jqk4388-private": "0.1.3",
+      "zhao-zg": "1.0.317"
+    }
+  },
+  {
+    "id": "yeguo",
+    "selected": "zhao-zg",
+    "sources": [
+      "zhao-zg"
+    ],
+    "versions": {
+      "zhao-zg": "2.4.0"
+    }
+  }
+]

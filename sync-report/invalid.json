@@ -1,0 +1,242 @@
+[
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "ai2048",
+      "name": "2048AI",
+      "version": "1.0.1",
+      "description": "2048AI短剧。v1.0.7 播放：与官网一致走 decode 取新鲜签名分片；补全 jpe/jpb/jpc/jpf/spg 路径；去掉硬编码 720；播放时再解析地址。封面：cover 回退保留。",
+      "api": 1,
+      "adult": true,
+      "repo": "mnyyds/ai2048",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "53c7f312e733d52d3936827240cfdde7d921228d49cf7447215ebedd58f5873d",
+        "main.js": "41190d15bcb82023ef560d7bfeb64aa60ecb0c813546b79aee38e9318b9a815c"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "ai2048",
+      "name": "2048AI",
+      "version": "1.0.10",
+      "description": "2048AI短剧。v1.0.10 修封面不加载：hr-ai 封面是前100字节 XOR 加密图，升 api2 加 coverDecrypt 解密（四库封面全覆盖）。v1.0.9 接入官方发布页全部有视频的线路：2048网站（永久地址2048ai1.com+备用2048ai2.com/2048ai.vip/2048ai.xyz/mdcmai5.xyz等，接口域名换了自动重新发现）+2048短剧H5/APP（2048crdj01/04.com、2048dj2/04/08.com、2048jd.com）+芒果短剧（2048yc.com）+闲鱼短剧（xyai01/02.com），三个短剧库分类/搜索/详情/游客播放全接，搜索精确不到自动模糊兜底。",
+      "api": 2,
+      "adult": true,
+      "repo": "mnyyds/ai2048",
+      "tag": "v1.0.10",
+      "sha256": {
+        "manifest.json": "4afe80ecbcba5dd6f8e64da5895e6ad2e24cf641363cab0fe92087db93855e1c",
+        "main.js": "7b42be11eccc17ff1c1f64bd1b08f359bde6c5754ea4ff983017cf7a603608db"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "aigo",
+      "name": "爱果短剧",
+      "version": "1.0.0",
+      "description": "黄果短剧 · 爱果原创 · 魔改短剧",
+      "api": 1,
+      "adult": true,
+      "repo": "mnyyds/aigo",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "30eeb0f3bca3bf0f81b1b1028393cd6571abf7ecb358a7ef8bf00481ea246098",
+        "main.js": "78cc3ef9d20aa183c2377aae679f04d80453c1f1ef79f350427882c853a11c4f"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "airugutv",
+      "name": "入骨短剧",
+      "version": "1.0.0",
+      "description": "成人短剧 · 分类浏览 · 在线搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "mnyyds/airugutv",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "29547ee6eb7784246fe8c4b3bf241f344d6abe7c8464691f74ebddb7529c00e9",
+        "main.js": "ab7ad3f08944922f4df1dd7753c40ec442bd2955703d309ec8051fa9196ac5a4"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "chengguo",
+      "name": "橙果短剧",
+      "version": "1.0.2",
+      "description": "橙果短剧：Nuxt 直出 + AES-128 HLS，真人/AI短剧/AI漫剧/AI魔改/原创，分类/分页/加密搜索接口/选集播放",
+      "api": 1,
+      "adult": true,
+      "repo": "mnyyds/chengguo",
+      "tag": "v1.0.2",
+      "sha256": {
+        "manifest.json": "fbf85df78e92fb96bac27586b3ae6e4d1b2fc77995eda29704d3a6f04ccc834e",
+        "main.js": "46fa48086ec29620ac78c474440fdcb68c69178540a4e37b07fa087d6b46b038"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "chengguo",
+      "name": "橙果短剧",
+      "version": "1.0.5",
+      "description": "橙果短剧：Nuxt 直出 + AES-128 HLS，真人/AI短剧/AI漫剧/AI魔改/原创，分类/分页/加密搜索接口/选集播放，加密封面 AES-CBC 解密（api2 coverDecrypt），站点 APP 专属锁定集自动切黄柚/柚子/绿果同名源播放（标题归一化+相似度匹配防错剧）",
+      "api": 2,
+      "adult": true,
+      "repo": "mnyyds/chengguo",
+      "tag": "v1.0.5",
+      "sha256": {
+        "manifest.json": "107c79eb6c2fea54d4c066d9a00ef6302e4b0185223850cf9d4fdfbfa06664ac",
+        "main.js": "f4739b199fe9ab214dda248bad03951b8ec5d3ffd57d6e6d2233e3a03c79d606"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "hongguonew2",
+      "name": "红果短剧（连季）",
+      "version": "1.0.2",
+      "description": "红果短剧连季版：多季拼成一条连续集数，自动下一集可跨季；真人剧/漫剧/AI剧/听书/小说，搜索弹幕，快速起播；选集纯数字一排5个方框",
+      "api": 1,
+      "adult": false,
+      "repo": "mnyyds/hongguonew2",
+      "tag": "v1.0.2",
+      "sha256": {
+        "manifest.json": "e8532292530bfe3f76870dc2a03678d58e8c3acffaf465ecc23ffe12353794a0",
+        "main.js": "91c546f8cf70f1e94808991b009a7d9e8ba076a8194b2ec6a48baeedca9d2286"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "hsck123",
+      "name": "黄色仓库·hsck123",
+      "version": "1.0.1",
+      "description": "黄色仓库 hsck123.com · 自动追踪镜像域名（记住的域名 + 页面镜像提示 + hsckN.u0u0.cc + hsckN.cctv38.com 号段探测 + 短域名 301 兜底）· 11 个分类（最新/国产新片/國產舊篇/无码中文字幕/有码中文字幕/日本无码/日本有码/骑兵破解/国产视频/欧美高清/动漫剧情）· 站内搜索（自动带 search2 token）· 详情页取正片 m3u8 直连 · 封面自动换成 CDN 域名（裸 IP 封面用播放目录的 vod.jpg 顶掉）",
+      "api": 1,
+      "adult": true,
+      "repo": "mnyyds/hsck123",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "a81b5d6327a9049492f33c531a265c455c11f571a27c6eb989d2b7b1d6c56876",
+        "main.js": "a521b225b3c860ca279bba583a57f272cd16472866d1b421775dc617ae7abfc3"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "lvguo-duanju",
+      "name": "绿果短剧",
+      "version": "1.0.1",
+      "description": "绿果短剧站源：推荐、最新、最热、新上架、魔创、魔改、午夜、漫剧，支持搜索、详情、分集与播放。",
+      "api": 1,
+      "adult": true,
+      "repo": "mnyyds/lvguo-duanju",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "9b0230e289d753cacc41ba532364c60cb19681f13bf3e560460662df0caf6684",
+        "main.js": "4391a18081601e3ee1675a1169d6dadd9b1f20d6520bfe0e4e2e68f4099eda13"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "youzi",
+      "name": "柚子短剧",
+      "version": "1.0.5",
+      "description": "柚子短剧：发布页优先自动抓取最新线路并验证，已学域名缓存切换，AI短剧/AI换脸/AI成人视频全分类加动态题材标签，播放走官方授权接口",
+      "api": 1,
+      "adult": true,
+      "repo": "mnyyds/youzi",
+      "tag": "v1.0.5",
+      "sha256": {
+        "manifest.json": "4f3edae4ced68ced4c48bb8b1f53c6ac6dd7577789f2cfa11cd141b4ef296d01",
+        "main.js": "c88eab4f7f9c223b9f2f291f9fe7496de0c810728cb965f2073fb5aa0f5287e1"
+      },
+      "category": "drama",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "zh-asmr-merged",
+      "name": "中文ASMR",
+      "version": "1.0.3",
+      "description": "ASMRmoon；步非烟asmrgay；搜索可搜音频标题；",
+      "api": 1,
+      "adult": true,
+      "repo": "mnyyds/zh-asmr-merged",
+      "tag": "v1.0.3",
+      "sha256": {
+        "manifest.json": "2416160ae2e3bb2fd0e0a0b8c4cce352d7bbc650a7a821852825c08d94de2213",
+        "main.js": "3a6a5186b56071e70c62d219e0e026ab6a9efc1ac402d0a11d19f7d7840da789"
+      },
+      "category": "audio",
+      "kind": "video"
+    }
+  },
+  {
+    "source": "zhao-zg",
+    "reason": "unsafe tag or path",
+    "entry": {
+      "id": "zhibo",
+      "name": "直播频道",
+      "version": "2.0.3",
+      "description": "直播频道：央卫视 CCTV 全 18 路、地方台、港澳台、影视。直播页与节目单（需 App 2.0.7+129 及以上），每条频道带多条实测线路自动切换，节目单 15 分钟自动换新并跳过过期数据。",
+      "api": 3,
+      "adult": false,
+      "repo": "zhao-zg/zhibo",
+      "tag": "v2.0.3",
+      "sha256": {
+        "manifest.json": "5fb9d0c576a17689380aa70fe405d85a80ef1c6cdb7da763c159b602b57876ba",
+        "main.js": "36e07995039676a2fea92635f396801e24b6b911c63abefb73784e12be5a603d"
+      },
+      "category": "live",
+      "kind": "video"
+    }
+  }
+]

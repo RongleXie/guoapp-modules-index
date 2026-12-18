@@ -1,0 +1,200 @@
+{
+  "format": 1,
+  "modules": [
+    {
+      "id": "fullboys",
+      "name": "FullBoys",
+      "version": "0.1.0",
+      "description": "亚洲男同影片，标签分类、搜索与关注度排序",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "fullboys-v0.1.0",
+      "path": "fullboys",
+      "sha256": {
+        "manifest.json": "c10d1ddcd1da66e6c015bb17c556efc690a7622b8bf925c75a7aa5de4b122194",
+        "main.js": "1e2a2a5efcf6ab9f73ae196026d01797ae08a8dbb65e448c992feca2e28dd564"
+      }
+    },
+    {
+      "id": "gagaoolala",
+      "name": "GagaOOLala",
+      "version": "0.1.6",
+      "description": "LGBTQ+ 正版串流：竖屏微剧 · 免费 · BL · 男同 · 女同 · 酷儿，支持账号登录、VIP 角标、DRM 授权、多语字幕与分辨率切换",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "gagaoolala-v0.1.6",
+      "path": "gagaoolala",
+      "sha256": {
+        "manifest.json": "f0a6650ba2da796c478e92f2a6835bbdc742a6de18bbbc00859db8329aaf5d35",
+        "main.js": "31e9791ddeccf7a2828e71e7c1161c963e8e6a1b3a7c3218ebfee75c5e20665a"
+      }
+    },
+    {
+      "id": "gayfusion",
+      "name": "GayFusion",
+      "version": "0.2.5",
+      "description": "五个男同影片站点的分站浏览：点一个标签只加载一个站点",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "gayfusion-v0.2.5",
+      "path": "gayfusion",
+      "sha256": {
+        "manifest.json": "91cd5cc2fa3defb08545e34e7a07cfbb35e7a53f8a5ea678dbfc38e7febfa677",
+        "main.js": "c86eda24c3bda5f6e508f4b427fe4896f3a619c5a83bcc80ee71ddbb66e5a8a4"
+      }
+    },
+    {
+      "id": "gaypornhot",
+      "name": "GayPornHot",
+      "version": "0.1.7",
+      "description": "欧美男同影片与片商合集，170+ 分类、排行榜与搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "gaypornhot-v0.1.7",
+      "path": "gaypornhot",
+      "sha256": {
+        "manifest.json": "ad306891f7634615e6fd0bc049f8a35bf9da2a463c1558ace2b7e89c48438611",
+        "main.js": "83121376a0b2738e5aa5692a2e897156ef95d558ea870796794f26d273cfd818"
+      }
+    },
+    {
+      "id": "guodong",
+      "name": "果洞短剧",
+      "version": "0.5.1",
+      "description": "耽美短剧 · AI 漫剧 · 自动建号 · 账号登录 · 双镜像站自动择优 · App 内解密播放（修复音频）",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "guodong-v0.5.1",
+      "path": "guodong",
+      "sha256": {
+        "manifest.json": "844caf1c9f7be8864d45c757592e0d187c65329351824813fa67b900bb5979e8",
+        "main.js": "8bca4b37372aadcbd432b8b4af45d5115612d819efac8af3d366ad993baa144c"
+      }
+    },
+    {
+      "id": "horlover",
+      "name": "4horLover",
+      "version": "0.1.6",
+      "description": "日本男同影片合集，播放前需在应用内浏览器完成短链验证",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "horlover-v0.1.6",
+      "path": "horlover",
+      "sha256": {
+        "manifest.json": "b36a43af5f0afa99ba79fc1b2ca9be674dc00c7bddea40a216763acf8718e7b8",
+        "main.js": "d467ec3f6d87d9484ed549f2ea27716de56fdbcba98ae5a91ad689050898d28a"
+      }
+    },
+    {
+      "id": "huangdou",
+      "name": "黄豆短剧",
+      "version": "0.1.3",
+      "description": "成人向竖屏短剧 · 分类 · 搜索 · 详情 · 直接取流",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "huangdou-v0.1.3",
+      "path": "huangdou",
+      "sha256": {
+        "manifest.json": "650cdd765bb5f86e351bc13a4af118751ea88174c113a6f4b44d653be4c18241",
+        "main.js": "7f189026448370563a1c467ed8f9e81e2308ca2ed9b5367c3aec42e6c7528017"
+      }
+    },
+    {
+      "id": "javboys",
+      "name": "JavBoys",
+      "version": "0.1.9",
+      "description": "日本 · 韩国 · 欧美男同影片，按分类浏览与搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "javboys-v0.1.9",
+      "path": "javboys",
+      "sha256": {
+        "manifest.json": "f024f419de1a4dd74cce4c33d181a02c9adee9aad967a60376cf3d3663866e83",
+        "main.js": "2bd00d59039c6ace6eeb929893becfe5bfb0cf04ecabd1058acce217b1e6ce2f"
+      }
+    },
+    {
+      "id": "jise",
+      "name": "基色短剧",
+      "version": "1.3.2",
+      "description": "真人剧 · AI 剧 · 账号登录 · 自动签到 · 金币解锁",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "jise-v1.3.2",
+      "path": "jise",
+      "sha256": {
+        "manifest.json": "902afd7dcba25e9ee203762ab98727c76473bf9453c58c53a2d442d107f42a9b",
+        "main.js": "4a5523945c67d2bb881a4f1f870f9055209df3982a0fcdf832482388d59de52c"
+      }
+    },
+    {
+      "id": "languo",
+      "name": "蓝果短剧",
+      "version": "1.2.1",
+      "description": "男同短剧 · AI 剧 · 男同 GV · 自动找最新域名",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "languo-v1.2.1",
+      "path": "languo",
+      "sha256": {
+        "manifest.json": "2598bd09aaa02f54dbf2937a96ff90f735adb96b23b8e31ab07c15f1e6c62d34",
+        "main.js": "91d3db7b62980801a310dbbac9aeab5977c468ef93b5e97113e485741ca28397"
+      }
+    },
+    {
+      "id": "netfuck",
+      "name": "Netfuck",
+      "version": "0.1.10",
+      "description": "日本 JAV 男同影片：按首页栏目组织最新视频、新片、老片、TOP20 排行与厂牌，支持搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "netfuck-v0.1.10",
+      "path": "netfuck",
+      "sha256": {
+        "manifest.json": "3034fdcdb2a50d3fa55b1cfea3524f3f5def021d82f91cf435461c0787a1589f",
+        "main.js": "a34f4507c72d1e0fc877b2cc4a5cb170175d9fdffbc04104e149269d9599ef7e"
+      }
+    },
+    {
+      "id": "porngay",
+      "name": "PornGay + GayPorn",
+      "version": "0.2.2",
+      "description": "欧美男同影片，合并 porngay.com 与 gayporn.com，分类/标签与关键词搜索，直接取 mp4 / HLS",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "porngay-v0.2.2",
+      "path": "porngay",
+      "sha256": {
+        "manifest.json": "719fc9158c5e718ba4c79e44199a9f945092de5255562aab67757687302bf482",
+        "main.js": "5c26a47c164bd223a996fe82c4e54a3ad9edbdaff9e2eda1d078dc9093374dd6"
+      }
+    },
+    {
+      "id": "thegay",
+      "name": "TheGay",
+      "version": "0.1.0",
+      "description": "欧美男同影片，230 个分类与关键词搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "thegay-v0.1.0",
+      "path": "thegay",
+      "sha256": {
+        "manifest.json": "5f7e086d28bb45d2307c20707841726d8a6ad057b9e9d23e851f055ddfb4fe23",
+        "main.js": "2f56aab3b1d89f729465cd98f847cab8bfa27c1e0fff560b529d1e5a1b9737c4"
+      }
+    }
+  ]
+}
