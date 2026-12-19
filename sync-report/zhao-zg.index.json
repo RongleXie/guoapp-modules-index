@@ -241,15 +241,15 @@
     {
       "id": "ai2048",
       "name": "2048AI",
-      "version": "1.0.10",
-      "description": "2048AI短剧。v1.0.10 修封面不加载：hr-ai 封面是前100字节 XOR 加密图，升 api2 加 coverDecrypt 解密（四库封面全覆盖）。v1.0.9 接入官方发布页全部有视频的线路：2048网站（永久地址2048ai1.com+备用2048ai2.com/2048ai.vip/2048ai.xyz/mdcmai5.xyz等，接口域名换了自动重新发现）+2048短剧H5/APP（2048crdj01/04.com、2048dj2/04/08.com、2048jd.com）+芒果短剧（2048yc.com）+闲鱼短剧（xyai01/02.com），三个短剧库分类/搜索/详情/游客播放全接，搜索精确不到自动模糊兜底。",
+      "version": "1.0.11",
+      "description": "修复点不同剧播放同一视频：播放时校验集数归属，串剧时按当前剧重新解析。接入2048网站、2048短剧、芒果短剧、闲鱼短剧四库，分类搜索详情播放，封面解密。",
       "api": 2,
       "adult": true,
       "repo": "mnyyds/ai2048",
-      "tag": "v1.0.10",
+      "tag": "v1.0.11",
       "sha256": {
-        "manifest.json": "4afe80ecbcba5dd6f8e64da5895e6ad2e24cf641363cab0fe92087db93855e1c",
-        "main.js": "7b42be11eccc17ff1c1f64bd1b08f359bde6c5754ea4ff983017cf7a603608db"
+        "manifest.json": "9e3f9993b791404a15ef0b296c7ba50e396fbeaab4ad014dbfcdcfb16b808e83",
+        "main.js": "8cf1e3059ba2e21a2456bd9729e4a7fc352bddd45d1e055439c2cfb42e7a4525"
       },
       "category": "drama",
       "kind": "video"
