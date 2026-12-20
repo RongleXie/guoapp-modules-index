@@ -1282,16 +1282,16 @@
     {
       "id": "gagaoolala",
       "name": "GagaOOLala",
-      "version": "0.1.7",
-      "description": "LGBTQ+ 正版串流：竖屏微剧 · 免费 · 电影 · 短片 · BL · 男同 · 女同 · 酷儿，支持账号登录、Cookie 持久会话、VIP 角标、DRM 授权、多语字幕与分辨率切换",
+      "version": "0.1.8",
+      "description": "LGBTQ+ 正版串流：竖屏微剧 · 免费 · 电影 · 短片 · BL · 男同 · 女同 · 酷儿，支持账号登录、Cookie 持久会话、VIP 角标、DRM 授权、多语字幕与分辨率切换、多季剧集与影片原名显示",
       "api": 1,
       "adult": true,
       "repo": "jqk4388/guoapp-modules-private",
-      "tag": "gagaoolala-v0.1.7",
+      "tag": "gagaoolala-v0.1.8",
       "path": "gagaoolala",
       "sha256": {
-        "manifest.json": "2f5d0ef47a9cf11c573112e092f1f27c31e1e1f9c5eb5a4ffdad087e9d64c971",
-        "main.js": "3aae0a485f90343dd4fa7640e21bec0b5024db8ada8ccfd9efce3e721ec420c8"
+        "manifest.json": "9cb3824b10b6ec171d91d57dc692c9c8856e10b8be304b70b7ed2e0094254a05",
+        "main.js": "ca056f03e3ec0e277002bcfc9232e939d85cb427575374f6f076da08df8c67e4"
       },
       "sources": [
         "jqk4388-private"
