@@ -195,6 +195,21 @@
         "manifest.json": "5f7e086d28bb45d2307c20707841726d8a6ad057b9e9d23e851f055ddfb4fe23",
         "main.js": "2f56aab3b1d89f729465cd98f847cab8bfa27c1e0fff560b529d1e5a1b9737c4"
       }
+    },
+    {
+      "id": "xinpianchang",
+      "name": "新片场",
+      "version": "1.1.6",
+      "description": "新片场编辑精选、动态分类、搜索、官方详情接口、多清晰度播放与微信扫码登录",
+      "api": 1,
+      "adult": false,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "xinpianchang-v1.1.6",
+      "path": "xinpianchang",
+      "sha256": {
+        "manifest.json": "c1a90113e09612887b7c80c371d89b5a415a5feaf967302df9c84bbb42881088",
+        "main.js": "bd59a978d547656d1088da8b5ae5cd3cd28eb2a8fa06301ad2d25a23a99df3e2"
+      }
     }
   ]
 }

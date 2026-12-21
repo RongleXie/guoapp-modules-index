@@ -1458,16 +1458,16 @@
     },
     {
       "id": "hsck123",
-      "name": "黄色仓库·hsck123",
-      "version": "1.0.1",
-      "description": "黄色仓库 hsck123.com · 自动追踪镜像域名（记住的域名 + 页面镜像提示 + hsckN.u0u0.cc + hsckN.cctv38.com 号段探测 + 短域名 301 兜底）· 11 个分类（最新/国产新片/國產舊篇/无码中文字幕/有码中文字幕/日本无码/日本有码/骑兵破解/国产视频/欧美高清/动漫剧情）· 站内搜索（自动带 search2 token）· 详情页取正片 m3u8 直连 · 封面自动换成 CDN 域名（裸 IP 封面用播放目录的 vod.jpg 顶掉）",
+      "name": "黄色仓库",
+      "version": "1.0.2",
+      "description": "黄色仓库 · 自动追踪镜像域名（主站与镜像优先、逐个快速探测）· 11 个分类（最新/国产新片/國產舊篇/无码中文字幕/有码中文字幕/日本无码/日本有码/骑兵破解/国产视频/欧美高清/动漫剧情）· 站内搜索 · 详情页取正片 m3u8 直连 · 封面自动换成 CDN 域名",
       "api": 1,
       "adult": true,
       "repo": "mnyyds/hsck123",
-      "tag": "v1.0.1",
+      "tag": "v1.0.2",
       "sha256": {
-        "manifest.json": "a81b5d6327a9049492f33c531a265c455c11f571a27c6eb989d2b7b1d6c56876",
-        "main.js": "a521b225b3c860ca279bba583a57f272cd16472866d1b421775dc617ae7abfc3"
+        "manifest.json": "cf6f4a340eeb5ddc1c434594ccb90d6e8cb0dcf0dcf81a4048dc2135da5701b8",
+        "main.js": "c391f0c87b30f72bda382cf93ea35b29a49a1b2171f4cc103cc0b8bf8ff990b8"
       },
       "category": "drama",
       "kind": "video"
@@ -3802,15 +3802,15 @@
     {
       "id": "zh-asmr-merged",
       "name": "中文ASMR",
-      "version": "1.0.3",
-      "description": "ASMRmoon；步非烟asmrgay；搜索可搜音频标题；",
+      "version": "1.0.4",
+      "description": "中文ASMR模块：ASMRmoon；步非烟；搜索可搜音频标题；自定义封面走ImgBB；",
       "api": 1,
       "adult": true,
       "repo": "mnyyds/zh-asmr-merged",
-      "tag": "v1.0.3",
+      "tag": "v1.0.4",
       "sha256": {
-        "manifest.json": "2416160ae2e3bb2fd0e0a0b8c4cce352d7bbc650a7a821852825c08d94de2213",
-        "main.js": "3a6a5186b56071e70c62d219e0e026ab6a9efc1ac402d0a11d19f7d7840da789"
+        "manifest.json": "8c033e91f7d161a99f6b0fb4d19607d0b2f4f15316287f3347039207769d484c",
+        "main.js": "beb1fd5bd3f322736cba30aa11c37915c8922845fef3986325e6376c869380c6"
       },
       "category": "audio",
       "kind": "video"
