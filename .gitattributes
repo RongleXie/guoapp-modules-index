@@ -1,0 +1,4 @@
+index.json text eol=lf
+sync-report/*.json text eol=lf
+# Preserve exact upstream bytes for the checksums in sources.json.
+sync-report/*.index.json -text

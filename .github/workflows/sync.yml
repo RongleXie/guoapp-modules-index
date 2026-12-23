@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '17 3 * * *'
   workflow_dispatch:
+    inputs:
+      approval:
+        description: 'Optional SHA-256 confirmation from a reviewed, blocked run'
+        required: false
+        type: string
 
 concurrency:
   group: public-module-index-sync
@@ -14,6 +19,7 @@ permissions:
 
 jobs:
   sync:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -21,31 +27,47 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Run offline regression tests
+        run: python -B -m unittest discover -s tests -v
       - name: Merge three source indexes
         env:
           GH_TOKEN: ${{ github.token }}
+          SYNC_APPROVAL: ${{ inputs.approval }}
         shell: bash
         run: |
           set -o pipefail
-          summary=$(python scripts/merge_indexes.py --output index.json --report-dir sync-report | tee /dev/stderr)
-          {
-            echo '### Public module index sync'
-            echo
-            printf '`%s`\n' "$summary"
-          } >> "$GITHUB_STEP_SUMMARY"
+          python -u scripts/merge_indexes.py 2>&1 | tee "$RUNNER_TEMP/index-sync.log"
+      - name: Verify generated index and reports
+        run: python -B -m unittest discover -s tests -k test_checked_in_snapshots
       - name: Commit public index
+        id: publish
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add index.json sync-report
-          if git diff --cached --quiet; then exit 0; fi
+          if git diff --cached --quiet; then
+            echo 'result=No changes' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           git commit -m 'chore(sync): update public merged index'
           git push
-      - name: Record failure summary
-        if: failure()
+          echo "result=Published $(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Record sync summary
+        if: always()
+        env:
+          STATUS: ${{ job.status }}
+          RESULT: ${{ steps.publish.outputs.result }}
         run: |
           {
-            echo '### Public module index sync failed'
+            echo "### Public module index sync ($STATUS)"
             echo
-            echo 'Check the failed step logs for source fetch or push details.'
+            echo "Trigger $GITHUB_EVENT_NAME · Base $GITHUB_SHA · ${RESULT:-Publication not confirmed}"
+            echo
+            if [ -f "$RUNNER_TEMP/index-sync.log" ]; then
+              sed 's/^/    /' "$RUNNER_TEMP/index-sync.log"
+            fi
+            if [ "$STATUS" != success ]; then
+              echo
+              echo 'See the failed step for details. Review all changes before using an approval code.'
+            fi
           } >> "$GITHUB_STEP_SUMMARY"
