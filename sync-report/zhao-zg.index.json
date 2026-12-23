@@ -169,6 +169,10 @@
       },
       "category": "novel",
       "kind": "novel",
+      "requirements": [
+        "login",
+        "settings"
+      ],
       "path": "69shuba"
     },
     {
@@ -335,6 +339,9 @@
       },
       "category": "novel",
       "kind": "novel",
+      "requirements": [
+        "login"
+      ],
       "path": "alicesw"
     },
     {
@@ -1013,6 +1020,9 @@
       },
       "category": "comic",
       "kind": "comic",
+      "requirements": [
+        "login"
+      ],
       "path": "ehentai"
     },
     {
@@ -1912,6 +1922,9 @@
       },
       "category": "comic",
       "kind": "comic",
+      "requirements": [
+        "login"
+      ],
       "path": "jmcomic"
     },
     {
@@ -2404,6 +2417,9 @@
       },
       "category": "video",
       "kind": "video",
+      "requirements": [
+        "login"
+      ],
       "path": "missav"
     },
     {
@@ -2526,6 +2542,23 @@
       "path": "nhentai"
     },
     {
+      "id": "niuniu",
+      "name": "牛牛视频",
+      "version": "1.2.1",
+      "description": "电影 · 剧集 · 综艺 · 动漫 · 短剧 · 直播 · 热舞 · 传媒 · 吃瓜 · 福利 · 午夜 · AI短剧 · 滴滴 · 嗒嗒 · 在线搜索 · 多线路",
+      "api": 2,
+      "adult": true,
+      "repo": "zhao-zg/guoapp-modules",
+      "tag": "v1.0.23",
+      "sha256": {
+        "manifest.json": "eccdbea3d12f4607c95782e7dcff5b64ac47d5b443c12238b2f1ce299161fd1d",
+        "main.js": "c284b663a681dd682766fb60d0fad2958d4ae3513b86a35bb6ca90cad5d4aced"
+      },
+      "category": "video",
+      "kind": "video",
+      "path": "niuniu"
+    },
+    {
       "id": "nudecosplay",
       "name": "NudeCosplay",
       "version": "1.0.205",
@@ -2608,6 +2641,9 @@
       },
       "category": "video",
       "kind": "video",
+      "requirements": [
+        "settings"
+      ],
       "path": "nyku"
     },
     {
@@ -2795,6 +2831,9 @@
       },
       "category": "video",
       "kind": "video",
+      "requirements": [
+        "login"
+      ],
       "path": "porn91"
     },
     {
@@ -2863,6 +2902,9 @@
       },
       "category": "novel",
       "kind": "novel",
+      "requirements": [
+        "settings"
+      ],
       "path": "ptwxz"
     },
     {
@@ -2948,6 +2990,9 @@
       },
       "category": "video",
       "kind": "video",
+      "requirements": [
+        "login"
+      ],
       "path": "sehuatang"
     },
     {
@@ -3101,6 +3146,9 @@
       },
       "category": "video",
       "kind": "video",
+      "requirements": [
+        "login"
+      ],
       "path": "supjav-cookie"
     },
     {
@@ -3271,6 +3319,9 @@
       },
       "category": "service",
       "kind": "mixed",
+      "requirements": [
+        "settings"
+      ],
       "path": "webdav"
     },
     {

@@ -1,20 +1,258 @@
 [
   {
     "id": "huangdou",
-    "selected": "jqk4388-private",
+    "selected": "guoapp-official",
     "sources": [
+      "guoapp-official",
+      "jqk4388-private"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.0",
+      "jqk4388-private": "0.1.3"
+    }
+  },
+  {
+    "id": "ai2048",
+    "selected": "zhao-zg",
+    "sources": [
+      "zhao-zg"
+    ],
+    "versions": {
+      "zhao-zg": "1.0.11"
+    }
+  },
+  {
+    "id": "beabox",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.1",
+      "zhao-zg": "1.0.132"
+    }
+  },
+  {
+    "id": "chaoliu",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.9",
+      "zhao-zg": "1.0.402"
+    }
+  },
+  {
+    "id": "chengguo",
+    "selected": "zhao-zg",
+    "sources": [
+      "zhao-zg"
+    ],
+    "versions": {
+      "zhao-zg": "1.0.5"
+    }
+  },
+  {
+    "id": "dsd",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.1",
+      "zhao-zg": "1.0.395"
+    }
+  },
+  {
+    "id": "guipian",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.1",
+      "zhao-zg": "1.0.268"
+    }
+  },
+  {
+    "id": "hanime1",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.1",
+      "zhao-zg": "1.0.135"
+    }
+  },
+  {
+    "id": "hanxiaoquan",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.1",
+      "zhao-zg": "1.0.283"
+    }
+  },
+  {
+    "id": "heitao",
+    "selected": "guoapp-official",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.1",
+      "zhao-zg": "1.0.1"
+    }
+  },
+  {
+    "id": "huangdou",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
       "jqk4388-private",
       "zhao-zg"
     ],
     "versions": {
-      "jqk4388-private": "0.1.3",
+      "guoapp-official": "1.0.0",
       "zhao-zg": "1.0.317"
+    }
+  },
+  {
+    "id": "huangguo-old",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.0",
+      "zhao-zg": "1.0.396"
+    }
+  },
+  {
+    "id": "huangguo-video",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.1",
+      "zhao-zg": "1.0.311"
+    }
+  },
+  {
+    "id": "huangguoai",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.2",
+      "zhao-zg": "1.0.310"
+    }
+  },
+  {
+    "id": "huangju",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.1",
+      "zhao-zg": "1.0.312"
+    }
+  },
+  {
+    "id": "ikanbot",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.5",
+      "zhao-zg": "1.0.248"
+    }
+  },
+  {
+    "id": "jinguoduanju",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.1",
+      "zhao-zg": "1.0.313"
+    }
+  },
+  {
+    "id": "missav",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.2",
+      "zhao-zg": "1.0.447"
+    }
+  },
+  {
+    "id": "sorani",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.2",
+      "zhao-zg": "1.0.264"
+    }
+  },
+  {
+    "id": "taiquan",
+    "selected": "guoapp-official",
+    "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.0",
+      "zhao-zg": "1.0.0"
     }
   },
   {
     "id": "yeguo",
     "selected": "zhao-zg",
     "sources": [
+      "guoapp-official",
+      "zhao-zg"
+    ],
+    "versions": {
+      "guoapp-official": "1.0.2",
+      "zhao-zg": "2.1.0"
+    }
+  },
+  {
+    "id": "yeguo",
+    "selected": "zhao-zg",
+    "sources": [
+      "guoapp-official",
       "zhao-zg"
     ],
     "versions": {

@@ -7,11 +7,11 @@
   {
     "name": "jqk4388-private",
     "url": "https://raw.githubusercontent.com/jqk4388/guoapp-modules-private/main/index.json",
-    "sha256": "83901e180c70a55110d2e001c47efa978c5ea2808cdbfc51ab1688a51f9d3f26"
+    "sha256": "9b77e0314314daab55500d37c14af5893feabf5647511b19dff88ecd937837c5"
   },
   {
     "name": "zhao-zg",
     "url": "https://raw.githubusercontent.com/zhao-zg/index/main/index.json",
-    "sha256": "a9cf96723a2f41dc2ca9edfc7e88674b81011732d78ab585db1aff1d1eea5038"
+    "sha256": "db503db4ea0d3e7c53572283a1899374b8ed6ff7e80101e9ddb837c16049caff"
   }
 ]

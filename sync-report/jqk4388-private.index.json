@@ -199,16 +199,16 @@
     {
       "id": "xinpianchang",
       "name": "新片场",
-      "version": "1.1.6",
-      "description": "新片场编辑精选、动态分类、搜索、官方详情接口、多清晰度播放与微信扫码登录",
+      "version": "1.1.7",
+      "description": "新片场编辑精选、动态分类、搜索、官方详情接口、多清晰度播放与微信扫码登录（修复 403，使用 Windows Chrome 浏览器请求头）",
       "api": 1,
       "adult": false,
       "repo": "jqk4388/guoapp-modules-private",
-      "tag": "xinpianchang-v1.1.6",
+      "tag": "xinpianchang-v1.1.7",
       "path": "xinpianchang",
       "sha256": {
-        "manifest.json": "c1a90113e09612887b7c80c371d89b5a415a5feaf967302df9c84bbb42881088",
-        "main.js": "bd59a978d547656d1088da8b5ae5cd3cd28eb2a8fa06301ad2d25a23a99df3e2"
+        "manifest.json": "46e100fab4b94e4dec8b6ea068c3bdfb5eda78aa9354bf73e9ca29cb1889ce42",
+        "main.js": "b769156fb9fd1ee1a190cf262e8f0d102b03f2d25532f428797a0d34784b4642"
       }
     }
   ]
