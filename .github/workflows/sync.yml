@@ -5,13 +5,17 @@ on:
     - cron: '17 3 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: public-module-index-sync
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,7 +24,15 @@ jobs:
       - name: Merge three source indexes
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/merge_indexes.py --output index.json --report-dir sync-report
+        shell: bash
+        run: |
+          set -o pipefail
+          summary=$(python scripts/merge_indexes.py --output index.json --report-dir sync-report | tee /dev/stderr)
+          {
+            echo '### Public module index sync'
+            echo
+            printf '`%s`\n' "$summary"
+          } >> "$GITHUB_STEP_SUMMARY"
       - name: Commit public index
         run: |
           git config user.name 'github-actions[bot]'
@@ -29,3 +41,11 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'chore(sync): update public merged index'
           git push
+      - name: Record failure summary
+        if: failure()
+        run: |
+          {
+            echo '### Public module index sync failed'
+            echo
+            echo 'Check the failed step logs for source fetch or push details.'
+          } >> "$GITHUB_STEP_SUMMARY"

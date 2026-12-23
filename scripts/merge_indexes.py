@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Merge two module indexes with deterministic conflict handling."""
+"""Merge module indexes with deterministic conflict handling."""
 import argparse
 import base64
 import hashlib
@@ -28,49 +28,63 @@ SOURCES = [
         "https://api.github.com/repos/zhao-zg/index/contents/index.json?ref=main",
     ]),
 ]
+FETCH_TIMEOUT_SECONDS = 30
+MAX_RESPONSE_BYTES = 2 * 1024 * 1024
+MAX_FETCH_ATTEMPTS = 3
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 REPO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 SAFE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._+/-]*$")
 
 def fetch(url):
     error = None
-    for attempt in range(3):
+    for attempt in range(MAX_FETCH_ATTEMPTS):
         try:
             headers = {"User-Agent": "guoapp-modules-merged/1.0"}
             token = os.environ.get("GH_TOKEN", "")
             if token and "api.github.com" in url:
                 headers["Authorization"] = f"Bearer {token}"
             request = Request(url, headers=headers)
-            with urlopen(request, timeout=30) as response:
-                data = response.read(2 * 1024 * 1024)
+            with urlopen(request, timeout=FETCH_TIMEOUT_SECONDS) as response:
+                data = response.read(MAX_RESPONSE_BYTES)
                 if not data:
                     raise ValueError("empty response")
                 if "api.github.com/repos/" in url:
                     document = json.loads(data.decode("utf-8"))
-                    import base64
                     return base64.b64decode(document["content"])
                 return data
         except Exception as exc:
             error = exc
-            if attempt < 2:
+            if attempt < MAX_FETCH_ATTEMPTS - 1:
                 time.sleep(2 ** attempt)
     raise RuntimeError(f"fetch failed: {url}: {error}")
 
 def version_key(value):
-    match = re.match(r"^v?(\\d+(?:\\.\\d+)*)", str(value).strip())
-    return tuple(int(part) for part in match.group(1).split(".")) if match else (0,)
+    match = re.match(r"^v?(\d+(?:\.\d+)*)", str(value).strip())
+    if not match:
+        return (0,)
+    parts = [int(part) for part in match.group(1).split(".")]
+    while len(parts) > 1 and parts[-1] == 0:
+        parts.pop()
+    return tuple(parts)
 
 def valid_entry(entry):
     if not isinstance(entry, dict):
         return False, "entry is not an object"
-    required = ("id", "name", "version", "api", "repo", "tag", "sha256")
+    required = ("id", "name", "version", "repo", "tag", "sha256")
     if any(not entry.get(key) for key in required):
         return False, "missing required field"
+    try:
+        api = int(entry.get("api"))
+    except (TypeError, ValueError):
+        return False, "invalid api"
+    if api < 0:
+        return False, "invalid api"
     if not re.fullmatch(r"[a-z0-9][a-z0-9._-]{0,63}", str(entry["id"])):
         return False, "invalid id"
     if not REPO.fullmatch(str(entry["repo"])):
         return False, "invalid repo"
-    if not SAFE.fullmatch(str(entry["tag"])) or not SAFE.fullmatch(str(entry.get("path", "") or "")):
+    path = entry.get("path")
+    if not SAFE.fullmatch(str(entry["tag"])) or (path is not None and path != "" and not SAFE.fullmatch(str(path))):
         return False, "unsafe tag or path"
     hashes = entry["sha256"]
     if not isinstance(hashes, dict) or not HEX64.fullmatch(str(hashes.get("manifest.json", ""))) or not HEX64.fullmatch(str(hashes.get("main.js", ""))):
@@ -110,8 +124,8 @@ def merge(source_docs):
             old_priority, old_item, old_source = current
             sources = sorted(set(old_item.get("sources", [])) | {source["name"]})
             old_item["sources"] = sources
-            candidate_key = (version_key(item["version"]), int(item.get("api", 0)), -priority)
-            old_key = (version_key(old_item["version"]), int(old_item.get("api", 0)), -old_priority)
+            candidate_key = (version_key(item["version"]), int(item["api"]), -priority)
+            old_key = (version_key(old_item["version"]), int(old_item["api"]), -old_priority)
             winner = item if candidate_key > old_key else old_item
             winner["sources"] = sources
             winner_source = source["name"] if winner is item else old_source
