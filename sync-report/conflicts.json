@@ -50,7 +50,7 @@
         "version": "1.0.132",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "beabox",
         "sha256": {
           "manifest.json": "9f8b86538f75f9a451ac419cb413bc80ed65fb842ff2a5cfdbd0c4253efb2744",
@@ -87,7 +87,7 @@
         "version": "1.0.402",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "chaoliu",
         "sha256": {
           "manifest.json": "68483eaf1e28ee8246148224ea1286f0709b82222c7d96b1de2f575dda6c60dc",
@@ -159,7 +159,7 @@
         "version": "1.0.395",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "dsd",
         "sha256": {
           "manifest.json": "baee95ea86d2b6c421fc21b5bf7faca06338291a098c9cfd77156f659d14f3f8",
@@ -181,6 +181,43 @@
     ]
   },
   {
+    "id": "duanju51",
+    "selected": "zhao-zg",
+    "reason": "higher_version",
+    "sources": [
+      "zhao-zg"
+    ],
+    "same_version_different_hash": false,
+    "candidates": [
+      {
+        "source": "zhao-zg",
+        "selected": true,
+        "version": "1.0.330",
+        "api": 2,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.26",
+        "path": "duanju51",
+        "sha256": {
+          "manifest.json": "1fa89b1cd656226ae91593c06921e5e392fb2eef0a020f42906b2b4038be8182",
+          "main.js": "29429851ff9b6cf065c57e94a3d21d160a18dcce0c2e6d3417476c951a46572a"
+        }
+      },
+      {
+        "source": "zhao-zg",
+        "selected": false,
+        "version": "1.0.329",
+        "api": 1,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.22",
+        "path": "duanju51",
+        "sha256": {
+          "manifest.json": "db0ca7f698de503e12f22f8cb3565633c630934eda5a0ceecaa1309ad8adc3ae",
+          "main.js": "5fce542f0fbdcda4fe86045e3571f227387831f0e679b7dbdedd6f2ad2288134"
+        }
+      }
+    ]
+  },
+  {
     "id": "guipian",
     "selected": "zhao-zg",
     "reason": "higher_version",
@@ -196,7 +233,7 @@
         "version": "1.0.268",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "guipian",
         "sha256": {
           "manifest.json": "a97c75903bbb38753b57d0fba3550784a88b7a9fc485703e27999b35448552cc",
@@ -218,6 +255,43 @@
     ]
   },
   {
+    "id": "haijiao",
+    "selected": "zhao-zg",
+    "reason": "higher_version",
+    "sources": [
+      "zhao-zg"
+    ],
+    "same_version_different_hash": false,
+    "candidates": [
+      {
+        "source": "zhao-zg",
+        "selected": true,
+        "version": "2.0.2",
+        "api": 2,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.26",
+        "path": "haijiao",
+        "sha256": {
+          "manifest.json": "3ad177f7ca72320290e121f6b3a5f9975c148ae4739f2ba7997aa923b3b8cacd",
+          "main.js": "42d3d43d219a52576f7dc800d800661cb5e681e12883fdc52c604d984e7fe892"
+        }
+      },
+      {
+        "source": "zhao-zg",
+        "selected": false,
+        "version": "1.0.0",
+        "api": 1,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.22",
+        "path": "haijiao",
+        "sha256": {
+          "manifest.json": "6ca35cec432c1b2533c114df60804465d782f756d78e1bff10b518de9393a3b0",
+          "main.js": "3a63edcb57f12fa6bcd9b3a1b33c871f7545c146ea497ca820d8fea37c1c356f"
+        }
+      }
+    ]
+  },
+  {
     "id": "hanime1",
     "selected": "zhao-zg",
     "reason": "higher_version",
@@ -233,7 +307,7 @@
         "version": "1.0.135",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "hanime1",
         "sha256": {
           "manifest.json": "69c59ae13dc2fe5b0c405836c29c9cefe85454d75c0f3defb04d04711c9bc1a9",
@@ -270,7 +344,7 @@
         "version": "1.0.283",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "hanxiaoquan",
         "sha256": {
           "manifest.json": "5cd3fa3042405d3474b6588535bc079923ea84c529db254cc0757303d93d844b",
@@ -319,11 +393,48 @@
         "version": "1.0.1",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "heitao",
         "sha256": {
           "manifest.json": "f7db2950239290d31f4e53a0003c6f433d2d8deb112d9dc04cc419cec0bb8658",
           "main.js": "9f2520bff162ffbbbf607dff35e27f6eeadf892cd5006269a8d5216b44e904f5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hgdju",
+    "selected": "zhao-zg",
+    "reason": "higher_version",
+    "sources": [
+      "zhao-zg"
+    ],
+    "same_version_different_hash": false,
+    "candidates": [
+      {
+        "source": "zhao-zg",
+        "selected": true,
+        "version": "2.0.2",
+        "api": 2,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.26",
+        "path": "hgdju",
+        "sha256": {
+          "manifest.json": "d9fbc0f246d1e780c6ca1836a798f7ec87fc3dde94c5834708b8498fddebf90e",
+          "main.js": "0a0b819d51e48108023f0e6fb8473fb67bd50eec44000cb5bba7dc7df7d609a2"
+        }
+      },
+      {
+        "source": "zhao-zg",
+        "selected": false,
+        "version": "2.0.0",
+        "api": 1,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.22",
+        "path": "hgdju",
+        "sha256": {
+          "manifest.json": "ff859e37b59bc1c2eb83f5d4e38ad9341588937b6b83c968459c81cedcd18ef4",
+          "main.js": "c36aafe1991a060415077adbf8377360dc73d8fac10518da140e4bff381f8801"
         }
       }
     ]
@@ -345,7 +456,7 @@
         "version": "1.0.317",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "huangdou",
         "sha256": {
           "manifest.json": "653b986e9c201b585d381e8bf39d689252875201ed740f7ebcf419750a932ec4",
@@ -395,7 +506,7 @@
         "version": "1.0.396",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "huangguo-old",
         "sha256": {
           "manifest.json": "01819490a099c5b22607df54c30e49bd6d0d5d69e3b5f65b0cbc4ceb912ae909",
@@ -432,7 +543,7 @@
         "version": "1.0.311",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "huangguo-video",
         "sha256": {
           "manifest.json": "71cc30dd6fc4d943f7889798025d62fbe7033de7003b618dfed933a5c3c5005e",
@@ -466,6 +577,19 @@
       {
         "source": "zhao-zg",
         "selected": true,
+        "version": "2.0.0",
+        "api": 2,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.26",
+        "path": "huangguoai",
+        "sha256": {
+          "manifest.json": "a19b671e86bbb26c0f3315e807fbe13f669b4c03524c719a942d5d6c862c3a0f",
+          "main.js": "0d2a94b8add987e148d68cc71b16f900027bbd12ddc05f5a72a2e67249a7fd0f"
+        }
+      },
+      {
+        "source": "zhao-zg",
+        "selected": false,
         "version": "1.0.310",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
@@ -506,7 +630,7 @@
         "version": "1.0.312",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "huangju",
         "sha256": {
           "manifest.json": "b91a97960fdeb5e489c7558948097043b6a991ce86260947f4c745ff6be2f29c",
@@ -528,6 +652,43 @@
     ]
   },
   {
+    "id": "huangtao",
+    "selected": "zhao-zg",
+    "reason": "higher_version",
+    "sources": [
+      "zhao-zg"
+    ],
+    "same_version_different_hash": false,
+    "candidates": [
+      {
+        "source": "zhao-zg",
+        "selected": true,
+        "version": "2.0.2",
+        "api": 2,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.26",
+        "path": "huangtao",
+        "sha256": {
+          "manifest.json": "5d12e795d49506b74a056a221574fc39643466bbb0589f2a842a41640e08f5cd",
+          "main.js": "7e8258736ec41738aa84bd319c8ae9d38ddd49f17655c705c71ef21c3b726e7f"
+        }
+      },
+      {
+        "source": "zhao-zg",
+        "selected": false,
+        "version": "2.0.1",
+        "api": 1,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.22",
+        "path": "huangtao",
+        "sha256": {
+          "manifest.json": "e1a084d188034866463cc0b7ad4a07fa80846cf36c1f67f9b65e0bb1611a42dc",
+          "main.js": "c44f49ab86e1e452dff04cdbb2462a193a5a3499d88226a704eb38b61add6305"
+        }
+      }
+    ]
+  },
+  {
     "id": "ikanbot",
     "selected": "zhao-zg",
     "reason": "higher_version",
@@ -543,7 +704,7 @@
         "version": "1.0.248",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "ikanbot",
         "sha256": {
           "manifest.json": "0e798da214e7f01e747e3810e3dc3df1bb8b5663e31c0757d9afcef013810023",
@@ -580,7 +741,7 @@
         "version": "1.0.313",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "jinguoduanju",
         "sha256": {
           "manifest.json": "2700e7a19f6eb63eaf959f89a42d36d119704a2fbf692615f2c566c0492770e7",
@@ -617,7 +778,7 @@
         "version": "1.0.447",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "missav",
         "sha256": {
           "manifest.json": "cea8b3adeb185e38037791ecc3956d2b026bc33475e1ca6b2c45b55594d96688",
@@ -651,13 +812,13 @@
       {
         "source": "zhao-zg",
         "selected": true,
-        "version": "1.0.264",
+        "version": "1.0.265",
         "api": 1,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "sorani",
         "sha256": {
-          "manifest.json": "d7ce13e6ec95901ee7b43319682efa09a3df029fef163ae1e7ad5f47c6f8171f",
+          "manifest.json": "308f17ec8cdefbe14be04fd43e07f57ed08abb2b4c19566cf009f8eb7770f2d0",
           "main.js": "3e7ee35d2fe637f3724de0272ecc7b14f6dd9da375b2c934cd67f9fe8743ce95"
         }
       },
@@ -703,11 +864,48 @@
         "version": "1.0.0",
         "api": 2,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "taiquan",
         "sha256": {
           "manifest.json": "5d2adc295bbf937057be9838933bf7f107f3e9b24fb09bc221155eab2090e186",
           "main.js": "f51b4cf5c29684559b0e0835dcecbc46a88a7338abf5b231ec7a8b5357c8c1be"
+        }
+      }
+    ]
+  },
+  {
+    "id": "xiaotang",
+    "selected": "zhao-zg",
+    "reason": "higher_version",
+    "sources": [
+      "zhao-zg"
+    ],
+    "same_version_different_hash": false,
+    "candidates": [
+      {
+        "source": "zhao-zg",
+        "selected": true,
+        "version": "1.0.320",
+        "api": 2,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.26",
+        "path": "xiaotang",
+        "sha256": {
+          "manifest.json": "f5ff80186bdd521da00b5455e1bc7be6abb0998c1d34d9830313533b7559fe45",
+          "main.js": "7db5098ae6d98dc569d777d76ccb771f6b39e7b2517977a4056cd38a6266e10c"
+        }
+      },
+      {
+        "source": "zhao-zg",
+        "selected": false,
+        "version": "1.0.319",
+        "api": 1,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.25",
+        "path": "xiaotang",
+        "sha256": {
+          "manifest.json": "d5b8a00a16e4f38c4dcd52fa709e74295a624fe8d46d88cd1350dad3c853b923",
+          "main.js": "052061db6bbfc34d9f82a37d853b86a5bad14ac8932450fcccec38a953febf53"
         }
       }
     ]
@@ -725,14 +923,14 @@
       {
         "source": "zhao-zg",
         "selected": true,
-        "version": "2.4.1",
+        "version": "2.5.0",
         "api": 2,
         "repo": "zhao-zg/guoapp-modules",
-        "tag": "v1.0.22",
+        "tag": "v1.0.26",
         "path": "yeguo",
         "sha256": {
-          "manifest.json": "591715c73aa7b423048ae662712a61203acdfa4541d05e8b0e38500d13f39ab7",
-          "main.js": "049925bd47058ff4577c0b182840f572335243d3a3e89795cd4d5d9131ca1c0b"
+          "manifest.json": "e2e1b97e9b1973387dbc4569bc7e64fa8fac13899bd16dc6afad2dcdb50e46cf",
+          "main.js": "19835597ba2e92b9d008c16bc4e1db49478c1afeb50442cbcdedae461739b552"
         }
       },
       {
