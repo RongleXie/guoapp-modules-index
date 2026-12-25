@@ -1,1 +1,49 @@
-[]
+[
+  {
+    "removed_on": "2026-12-25",
+    "source": "zhao-zg",
+    "module": {
+      "id": "dreamshorts",
+      "name": "DS短劇",
+      "version": "1.0.0",
+      "description": "DS短劇（DreamShorts）：AI 短劇首頁片池、本地目錄搜尋、標籤篩選、系列分集與 HLS 播放；站點無遠端搜尋，鎖定集數需登入與金幣解鎖。",
+      "api": 1,
+      "adult": false,
+      "repo": "zhao-zg/guoapp-modules",
+      "tag": "v1.0.26",
+      "sha256": {
+        "manifest.json": "225c04afbdde90da0a7b35435f525a7f771246ff6e092c9b746f74379b6d78ee",
+        "main.js": "8f25394841363880597571d50f6b2aae4a4eed309410fb09b17a46b128b1cc14"
+      },
+      "category": "drama",
+      "kind": "video",
+      "path": "dreamshorts",
+      "sources": [
+        "zhao-zg"
+      ]
+    }
+  },
+  {
+    "removed_on": "2026-12-25",
+    "source": "zhao-zg",
+    "module": {
+      "id": "hongguonew2",
+      "name": "红果短剧（连季）",
+      "version": "1.0.2",
+      "description": "红果短剧连季版：多季拼成一条连续集数，自动下一集可跨季；真人剧/漫剧/AI剧/听书/小说，搜索弹幕，快速起播；选集纯数字一排5个方框",
+      "api": 1,
+      "adult": false,
+      "repo": "mnyyds/hongguonew2",
+      "tag": "v1.0.2",
+      "sha256": {
+        "manifest.json": "e8532292530bfe3f76870dc2a03678d58e8c3acffaf465ecc23ffe12353794a0",
+        "main.js": "91c546f8cf70f1e94808991b009a7d9e8ba076a8194b2ec6a48baeedca9d2286"
+      },
+      "category": "drama",
+      "kind": "video",
+      "sources": [
+        "zhao-zg"
+      ]
+    }
+  }
+]
