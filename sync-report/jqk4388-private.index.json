@@ -64,16 +64,16 @@
     {
       "id": "guodong",
       "name": "果洞短剧",
-      "version": "0.5.1",
-      "description": "耽美短剧 · AI 漫剧 · 自动建号 · 账号登录 · 双镜像站自动择优 · App 内解密播放（修复音频）",
+      "version": "0.5.2",
+      "description": "耽美短剧 · AI 漫剧 · 自动建号 · 账号登录 · 双镜像站自动择优 · App 内直接播放（私有加密与明文 HLS 兼容）",
       "api": 1,
       "adult": true,
       "repo": "jqk4388/guoapp-modules-private",
-      "tag": "guodong-v0.5.1",
+      "tag": "guodong-v0.5.2",
       "path": "guodong",
       "sha256": {
-        "manifest.json": "844caf1c9f7be8864d45c757592e0d187c65329351824813fa67b900bb5979e8",
-        "main.js": "8bca4b37372aadcbd432b8b4af45d5115612d819efac8af3d366ad993baa144c"
+        "manifest.json": "4e6908b383ab0f85aab00e02f71d4a9c437a7e90cdefbe0691595cbb0b0875a4",
+        "main.js": "7ac361d676d2464a976c18bd855151157b851b3d591aee4f5fc7650b5452621c"
       }
     },
     {
@@ -89,21 +89,6 @@
       "sha256": {
         "manifest.json": "b36a43af5f0afa99ba79fc1b2ca9be674dc00c7bddea40a216763acf8718e7b8",
         "main.js": "d467ec3f6d87d9484ed549f2ea27716de56fdbcba98ae5a91ad689050898d28a"
-      }
-    },
-    {
-      "id": "huangdou",
-      "name": "黄豆短剧",
-      "version": "0.1.3",
-      "description": "成人向竖屏短剧 · 分类 · 搜索 · 详情 · 直接取流",
-      "api": 1,
-      "adult": true,
-      "repo": "jqk4388/guoapp-modules-private",
-      "tag": "huangdou-v0.1.3",
-      "path": "huangdou",
-      "sha256": {
-        "manifest.json": "650cdd765bb5f86e351bc13a4af118751ea88174c113a6f4b44d653be4c18241",
-        "main.js": "7f189026448370563a1c467ed8f9e81e2308ca2ed9b5367c3aec42e6c7528017"
       }
     },
     {
@@ -124,16 +109,16 @@
     {
       "id": "jise",
       "name": "基色短剧",
-      "version": "1.3.2",
-      "description": "真人剧 · AI 剧 · 账号登录 · 自动签到 · 金币解锁",
-      "api": 1,
+      "version": "1.4.1",
+      "description": "发布页寻址 · 账号登录 · 真实标签分类 · 六榜排行 · 免费完整播放 · 会员预览",
+      "api": 2,
       "adult": true,
       "repo": "jqk4388/guoapp-modules-private",
-      "tag": "jise-v1.3.2",
+      "tag": "jise-v1.4.1",
       "path": "jise",
       "sha256": {
-        "manifest.json": "902afd7dcba25e9ee203762ab98727c76473bf9453c58c53a2d442d107f42a9b",
-        "main.js": "4a5523945c67d2bb881a4f1f870f9055209df3982a0fcdf832482388d59de52c"
+        "manifest.json": "be25c14fa93d6510c4a4d9828b6b98459fa67df7e51e49931c23d2788832a107",
+        "main.js": "63f903878834e42fe0bef3eb595fef96da1bc7de44ead0ef2ac9d1c34528fdb7"
       }
     },
     {
@@ -164,6 +149,21 @@
       "sha256": {
         "manifest.json": "3034fdcdb2a50d3fa55b1cfea3524f3f5def021d82f91cf435461c0787a1589f",
         "main.js": "a34f4507c72d1e0fc877b2cc4a5cb170175d9fdffbc04104e149269d9599ef7e"
+      }
+    },
+    {
+      "id": "nushort",
+      "name": "NUShort 短剧",
+      "version": "0.1.0",
+      "description": "NUShort 短剧 · 账号登录 · Cookie 持久会话 · 全量标签分类 · 繁简字幕 · 实时弹幕",
+      "api": 1,
+      "adult": true,
+      "repo": "jqk4388/guoapp-modules-private",
+      "tag": "nushort-v0.1.0",
+      "path": "nushort",
+      "sha256": {
+        "manifest.json": "166f4d4704d612c2555a6f11819a4da77da3256e99ecb29ea192da8b54884d9f",
+        "main.js": "1300f391a061e58be1ed352ea7baea1ad009de50c8fe572ae1cfdd1de77a9587"
       }
     },
     {

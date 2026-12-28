@@ -445,7 +445,6 @@
     "reason": "higher_version",
     "sources": [
       "guoapp-official",
-      "jqk4388-private",
       "zhao-zg"
     ],
     "same_version_different_hash": false,
@@ -473,19 +472,6 @@
         "sha256": {
           "manifest.json": "d58c2a7f69b764ebfef265cdd3693a5fd96b261c3938ad6c040d233bd27605d1",
           "main.js": "c1c0aa9d54e1825acfd4411b58e634d58e131a1f0a7266df6d52fce7324aac26"
-        }
-      },
-      {
-        "source": "jqk4388-private",
-        "selected": false,
-        "version": "0.1.3",
-        "api": 1,
-        "repo": "jqk4388/guoapp-modules-private",
-        "tag": "huangdou-v0.1.3",
-        "path": "huangdou",
-        "sha256": {
-          "manifest.json": "650cdd765bb5f86e351bc13a4af118751ea88174c113a6f4b44d653be4c18241",
-          "main.js": "7f189026448370563a1c467ed8f9e81e2308ca2ed9b5367c3aec42e6c7528017"
         }
       }
     ]
@@ -795,6 +781,44 @@
         "sha256": {
           "manifest.json": "dfde85817039ea20d390a55ad4905234e4953c4effba6034b4ab7f6dbb582457",
           "main.js": "ab1932a66b1c931f5847d37338e59b68352b458d6990aa22c30a3192780f6e0d"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nushort",
+    "selected": "zhao-zg",
+    "reason": "higher_version",
+    "sources": [
+      "jqk4388-private",
+      "zhao-zg"
+    ],
+    "same_version_different_hash": false,
+    "candidates": [
+      {
+        "source": "zhao-zg",
+        "selected": true,
+        "version": "1.0.0",
+        "api": 1,
+        "repo": "zhao-zg/guoapp-modules",
+        "tag": "v1.0.27",
+        "path": "nushort",
+        "sha256": {
+          "manifest.json": "badf3638a4679781c4b4918a00e42c572c625bdfd07febbbbcb1d51b68c8b83d",
+          "main.js": "0dc5a78db788ecb012abaefa84e144e3d467b8f34070c87ced53ce44b78b96aa"
+        }
+      },
+      {
+        "source": "jqk4388-private",
+        "selected": false,
+        "version": "0.1.0",
+        "api": 1,
+        "repo": "jqk4388/guoapp-modules-private",
+        "tag": "nushort-v0.1.0",
+        "path": "nushort",
+        "sha256": {
+          "manifest.json": "166f4d4704d612c2555a6f11819a4da77da3256e99ecb29ea192da8b54884d9f",
+          "main.js": "1300f391a061e58be1ed352ea7baea1ad009de50c8fe572ae1cfdd1de77a9587"
         }
       }
     ]
