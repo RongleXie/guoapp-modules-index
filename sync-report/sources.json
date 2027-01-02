@@ -1,7 +1,7 @@
 [
   {
     "name": "guoapp-official",
-    "url": "https://raw.githubusercontent.com/guoapp-modules/index/main/index.json",
+    "url": "https://cdn.jsdelivr.net/gh/guoapp-modules/index@main/index.json",
     "sha256": "62f365f5708a26a527ff63835568b90af1abd56421ce32f324788f9ffc19eac1"
   },
   {
